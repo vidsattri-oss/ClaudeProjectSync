@@ -1,11 +1,11 @@
 {
-  "id": "claude-obsidian-sync",
-  "name": "Claude Projects Sync",
-  "version": "1.0.0",
-  "minAppVersion": "1.4.0",
-  "description": "Sync your Claude.ai project conversations into Obsidian as markdown notes.",
-  "author": "Satya",
-  "authorUrl": "https://github.com/vidsattri-oss",
-  "fundingUrl": "",
-  "isDesktopOnly": true
+	"id": "claude-obsidian-sync",
+	"name": "Claude Projects Sync",
+	"version": "1.2.0",
+	"minAppVersion": "1.4.0",
+	"description": "Sync your Claude.ai project conversations into Obsidian as markdown notes.",
+	"author": "Satya",
+	"authorUrl": "https://github.com/vidsattri-oss",
+	"fundingUrl": "",
+	"isDesktopOnly": true
 }
