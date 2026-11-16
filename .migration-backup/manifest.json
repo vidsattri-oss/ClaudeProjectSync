@@ -1,0 +1,118 @@
+{
+  "source_folder": "claude-obsidian-sync",
+  "source_branch": "master",
+  "source_head": "d8be24b415cc6af9a8fbf7c9eab42398948a932f",
+  "purpose": "Pre-Linux migration backup; original workspace unchanged",
+  "excluded": [
+    {
+      "path": "node_modules/",
+      "reason": "generated logs, dependency or cache"
+    }
+  ],
+  "redacted_files": [
+    {
+      "path": "test-messages.mjs",
+      "kinds": [
+        "API token"
+      ],
+      "blob": "8274f4496ce449e637fd86b4b34aa751b57ddf75"
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "raw_sha256": "b2c74c1c3390fa6c18ae9d9b6ac22950dc76b8e192fc952bd1f7ce62d0f11d41",
+      "size": 53
+    },
+    {
+      "path": "README.md",
+      "raw_sha256": "be3bc4d6e8407a6a1829c4d4d20c18570ba34f4c002d0dae72b6db81db141e43",
+      "size": 3135
+    },
+    {
+      "path": "deploy.mjs",
+      "raw_sha256": "703ecb36e188400de1291309679b9930fbfd4aa094751ad848861e8d8e46801e",
+      "size": 421
+    },
+    {
+      "path": "esbuild.config.mjs",
+      "raw_sha256": "887c53e33dcf30a1a67568f0369cf6eaa18fab5784a157d13f343cdcb9671c49",
+      "size": 996
+    },
+    {
+      "path": "main.js",
+      "raw_sha256": "8b6b19d7886237e99523696cd8b4ac867118912ea25f83a73e06a2c137beddab",
+      "size": 16276
+    },
+    {
+      "path": "main.ts",
+      "raw_sha256": "e0a6e77ae12fbb638a9730b78b485170935ab42bf8638e6d617ffc4add2d4298",
+      "size": 28724
+    },
+    {
+      "path": "manifest.json",
+      "raw_sha256": "8855b2fd933fe73a626c452815fa937a63220ef7cea0ee98fa1e7e0e19952602",
+      "size": 322
+    },
+    {
+      "path": "obsidian_tagger.py",
+      "raw_sha256": "a32b939cb7b82b1e74fb45ec9b1975c5cb6407064d1896c7e157e863bf5ef27c",
+      "size": 14702
+    },
+    {
+      "path": "package-lock.json",
+      "raw_sha256": "229ec982dbfa822b55974262f3671a7d7aab16c6092149984c8e330645bf03a5",
+      "size": 77225
+    },
+    {
+      "path": "package.json",
+      "raw_sha256": "29a569657d9f86724a8394f44e7d129911f13a65691f1a07e5affbcdad90ff2e",
+      "size": 781
+    },
+    {
+      "path": "retag-vault.mjs",
+      "raw_sha256": "6dfde404c0d240cb280e6f20bd5895d4244a406e562aef894bc06aa4897db010",
+      "size": 10919
+    },
+    {
+      "path": "test-api.mjs",
+      "raw_sha256": "5882bbad4d736a4cb9f8f67a28279d4b74d434ffc8ea1ddb1ade55715b899409",
+      "size": 2824
+    },
+    {
+      "path": "test-full.mjs",
+      "raw_sha256": "c1351169836b862643061fac576ac5645b8a2be6fb1da91a77ccaa439121d2dc",
+      "size": 4951
+    },
+    {
+      "path": "test-messages.mjs",
+      "raw_sha256": "f3d23fedbbefa4c670079f03db19f2d903e1a89dcee65c641e724585a96383b6",
+      "size": 1545
+    },
+    {
+      "path": "test-render.mjs",
+      "raw_sha256": "820c8b0e6fbf01b96deddc5fe817e919ab165f44fc709ede9b81f6fcbfd76e53",
+      "size": 912
+    },
+    {
+      "path": "test-tagger.mjs",
+      "raw_sha256": "fcba5a49191a2e8452f4579434404dcbd0cfb2e3c3582f6557f644f0ad0a6430",
+      "size": 4771
+    },
+    {
+      "path": "tsconfig.json",
+      "raw_sha256": "22688632f83fbc8a2ff100e69c34c5f2bd3a54def211bdf38ae37074f7120e9f",
+      "size": 370
+    },
+    {
+      "path": "version-bump.mjs",
+      "raw_sha256": "0e5d52da2f5198c2af2c11673870c06feb89218a0b083275575373b9952d5a64",
+      "size": 626
+    },
+    {
+      "path": "versions.json",
+      "raw_sha256": "fd193bbbc40092d7ff9369dc2eda309dbfca5ad8aa38d022342b651afa6057c0",
+      "size": 41
+    }
+  ]
+}
